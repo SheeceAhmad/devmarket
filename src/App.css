@@ -1,0 +1,76 @@
+/* RESET TOP-LEVEL CONTAINERS */
+html, 
+body, 
+#root {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  height: auto !important; /* Vital: Allows height to grow */
+  min-height: 100vh !important;
+  overflow-y: auto !important; /* Forces scrollability */
+  overflow-x: hidden !important;
+  display: block !important; /* Removes flex-centering */
+}
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: block; /* Ensure this isn't set to overflow: hidden */
+}
+/* FORCE ENABLE SCROLLING */
+html, 
+body, 
+#root, 
+.layout-wrapper, 
+main, 
+.page-wrapper {
+    height: auto !important;
+    min-height: 100% !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    display: block !important; 
+}
+
+/* Ensure the layout-wrapper can still act as a flex container 
+   if we want the footer at the bottom */
+.layout-wrapper {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.App {
+  display: block !important;
+  width: 100%;
+}
+
+.layout-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Redefine App-header to stay out of the way */
+.App-header {
+  background-color: #282c34;
+  min-height: auto; 
+  display: block; 
+  color: white;
+}
+
+body {
+  background: radial-gradient(circle at top left, rgba(20, 184, 166, 0.08), transparent 28%),
+              radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.08), transparent 32%),
+              #f8fafc;
+  color: #0f172a;
+}
+
+main {
+  min-height: calc(100vh - 180px);
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: 'Inter', sans-serif;
+}

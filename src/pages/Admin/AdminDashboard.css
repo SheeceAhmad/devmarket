@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --dm-teal: #14b8a6;
+  --dm-bg: #f8fafc;
+  --dm-border: #e2e8f0;
+  --dm-slate-900: #0f172a;
+  --dm-slate-600: #475569;
+  --dm-slate-400: #94a3b8;
+}
+
+* { font-family: 'Inter', sans-serif; box-sizing: border-box; }
+/* 1. Reset the Root */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden; /* This kills the primary browser scrollbar */
+}
+
+/* 2. The Shell Framework */
+.dm-grid-shell {
+  display: flex; 
+  height: 100vh; /* Must be exactly viewport height */
+  width: 100vw;
+  overflow: hidden; /* Prevents the sidebar from scrolling with the page */
+}
+
+/* 3. The Main Viewport */
+.dm-main-viewport {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden; /* Kills the second scrollbar */
+}
+
+/* 4. THE ONLY SCROLLER */
+.dm-content-area {
+  flex: 1;
+  overflow-y: auto; /* THIS is your single, functional scrollbar */
+  overflow-x: hidden; /* Explicitly kill horizontal shifting */
+  background: var(--dm-bg);
+  padding: 40px;
+  /* Optional: Smooth scrolling for a premium feel */
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar Styling (Optional, for a 'Sleek' look) */
+.dm-content-area::-webkit-scrollbar {
+  width: 8px;
+}
+.dm-content-area::-webkit-scrollbar-track {
+  background: transparent;
+}
+.dm-content-area::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+.dm-content-area::-webkit-scrollbar-thumb:hover {
+  background: var(--dm-teal);
+}
+.dm-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* HEADER STYLE */
+.dm-welcome-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.dm-welcome-text h1 { font-size: 28px; font-weight: 700; color: var(--dm-slate-900); margin: 0; }
+.dm-welcome-text p { color: var(--dm-slate-400); margin-top: 8px; font-size: 14px; }
+
+.dm-header-actions { display: flex; gap: 12px; }
+
+/* BUTTONS */
+.dm-btn-primary { 
+  background: var(--dm-teal); color: white; border: none; padding: 10px 20px; 
+  border-radius: 10px; font-weight: 600; cursor: pointer; transition: 0.2s;
+  display: flex; align-items: center; gap: 8px;
+}
+.dm-btn-secondary { 
+  background: white; border: 1px solid var(--dm-border); color: var(--dm-slate-600); 
+  padding: 10px 20px; border-radius: 10px; font-weight: 600; cursor: pointer;
+  display: flex; align-items: center; gap: 8px;
+}
+.dm-btn-primary:hover { opacity: 0.9; transform: translateY(-1px); }
+
+/* STAT CARDS */
+.dm-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.dm-stat-card {
+  background: white;
+  border: 1px solid var(--dm-border);
+  border-radius: 16px;
+  padding: 24px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.dm-stat-card:hover { transform: translateY(-4px); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05); }
+
+.dm-stat-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.dm-icon-box { 
+  width: 44px; height: 44px; border-radius: 12px; 
+  display: flex; align-items: center; justify-content: center; font-size: 20px;
+}
+
+.dm-icon-box.purple { background: #f5f3ff; color: #8b5cf6; }
+.dm-icon-box.blue { background: #eff6ff; color: #3b82f6; }
+.dm-icon-box.orange { background: #fffbeb; color: #f59e0b; }
+.dm-icon-box.red { background: #fef2f2; color: #ef4444; }
+
+.dm-trend { font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px; display: flex; align-items: center; gap: 4px; }
+.dm-trend.pos { background: #f0fdf4; color: #16a34a; }
+.dm-trend.neg { background: #fef2f2; color: #dc2626; }
+
+.dm-stat-info label { color: var(--dm-slate-400); font-size: 13px; font-weight: 500; }
+.dm-stat-info h2 { font-size: 24px; font-weight: 700; color: var(--dm-slate-900); margin: 6px 0 0 0; }
+
+/* TABLE CARD */
+.dm-table-card { 
+  background: white; 
+  border: 1px solid var(--dm-border); 
+  border-radius: 16px; 
+  padding: 24px; 
+  box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+}
+
+.dm-card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+.dm-card-header h3 { font-size: 18px; font-weight: 700; color: var(--dm-slate-900); margin: 0; }
+.dm-text-btn { background: none; border: none; color: var(--dm-teal); font-weight: 600; cursor: pointer; font-size: 14px; }
+
+.dm-data-table { width: 100%; border-collapse: collapse; }
+.dm-data-table th { 
+  text-align: left; font-size: 11px; color: var(--dm-slate-400); padding: 12px 16px; 
+  border-bottom: 1px solid var(--dm-border); letter-spacing: 0.05em; text-transform: uppercase;
+}
+.dm-data-table td { padding: 16px; border-bottom: 1px solid #f8fafc; font-size: 14px; color: var(--dm-slate-600); }
+
+.dm-id-cell { font-family: 'Courier New', monospace; font-weight: 700; color: var(--dm-slate-400); }
+.dm-price-cell { font-weight: 700; color: var(--dm-slate-900); }
+
+/* CUSTOMER INFO IN TABLE */
+.dm-customer-info { display: flex; align-items: center; gap: 12px; }
+.dm-avatar-circle { 
+  width: 36px; height: 36px; border-radius: 50%; background: #f1f5f9; 
+  color: var(--dm-teal); font-weight: 700; font-size: 12px;
+  display: flex; align-items: center; justify-content: center; border: 1px solid var(--dm-border);
+}
+.dm-cust-meta p { margin: 0; font-weight: 600; color: var(--dm-slate-900); font-size: 14px; }
+.dm-cust-meta span { font-size: 12px; color: var(--dm-slate-400); }
+
+/* BADGES */
+.dm-badge { padding: 4px 12px; border-radius: 20px; font-size: 11px; font-weight: 700; }
+.dm-badge.success { background: #f0fdf4; color: #16a34a; }

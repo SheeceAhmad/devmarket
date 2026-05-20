@@ -1,0 +1,203 @@
+.pd-page-wrapper {
+  background-color: #f8fbff;
+  padding-bottom: 80px;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.pd-container {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.pd-breadcrumbs {
+  padding: 24px 0;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.pd-breadcrumbs span { margin: 0 8px; }
+
+/* The Main Layout Grid */
+.pd-main-grid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 60px;
+  align-items: start;
+}
+
+/* Left Section Styling */
+.pd-hero-image {
+  width: 100%;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  display: block;
+}
+
+.pd-description-area {
+  margin-top: 40px;
+}
+
+.pd-section-title {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.pd-text-content {
+  line-height: 1.8;
+  color: #475569;
+  font-size: 16px;
+  white-space: pre-line; /* Keeps database formatting */
+}
+
+.pd-badge-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.pd-info-card {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+/* Sidebar & Sticky Card */
+.pd-sidebar {
+  position: sticky;
+  top: 40px;
+}
+
+.pd-sticky-card {
+  padding: 32px;
+  border-radius: 20px;
+  border: 1px solid #f1f5f9;
+  background: #fff;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pd-sticky-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.12);
+}
+
+.pd-main-title {
+  font-size: 28px;
+  font-weight: 900;
+  color: #0f172a;
+  margin: 12px 0 6px 0;
+}
+
+.pd-price-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.pd-price {
+  font-size: 34px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.pd-save-badge {
+  background: #f0fdf4;
+  color: #16a34a;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Button Group Styling */
+.pd-button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.btn-buy-now, .btn-add-cart {
+  width: 100%;
+  padding: 16px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: 0.2s ease;
+}
+
+.btn-buy-now {
+  background: #10b981; /* Matching the Green in reference */
+  color: white;
+  border: none;
+}
+
+.btn-buy-now:hover { background: #059669; }
+
+.btn-add-cart {
+  background: #ffffff;
+  color: #10b981;
+  border: 2px solid #10b981;
+}
+
+/* Feature List */
+.pd-key-features h3 {
+  font-size: 15px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.pd-key-features ul {
+  list-style: none;
+  padding: 0;
+}
+
+.pd-key-features li {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pd-key-features li::before {
+  content: "✓";
+  color: #10b981;
+  font-weight: bold;
+}
+
+/* License Box (The bottom small section) */
+.pd-license-box {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.license-info strong { font-size: 13px; display: block; }
+.license-info p { font-size: 12px; color: #94a3b8; }
+.btn-license-update {
+  background: none;
+  border: none;
+  color: #10b981;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+}

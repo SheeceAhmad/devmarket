@@ -1,0 +1,108 @@
+/* --- FOOTER SECTION --- */
+.footer-main {
+  background-color: #F8F9FAFF; /* The light gray/blue background from mockup */
+  padding: 80px 8% 40px;
+  border-top: 1px solid #DDE1E6FF; /* subtle divider */
+}
+
+.footer-top-content {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin: 0 auto 60px;
+  gap: 40px;
+}
+
+/* Brand Column Styling */
+.footer-col-brand {
+  flex: 0 0 300px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.logo-square {
+  background: #6952E0FF;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.footer-logo span {
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: #171A1FFF;
+}
+
+.footer-tagline {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 22px;
+  color: #565D6DFF;
+  margin-bottom: 24px;
+}
+
+.footer-social-icons {
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+  color: #171A1FFF;
+}
+
+.footer-social-icons ion-icon {
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.footer-social-icons ion-icon:hover {
+  color: #6952E0FF;
+}
+
+/* Link Columns Styling */
+.footer-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #171A1FFF;
+  margin-bottom: 24px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #565D6DFF;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.footer-links li:hover {
+  color: #6952E0FF;
+}
+
+/* Bottom Copyright Bar */
+.footer-copyright-bar {
+  text-align: center;
+  border-top: 1px solid #DDE1E6FF;
+  padding-top: 32px;
+}
+
+.footer-copyright-bar p {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: #9095A1FF; /* neutral-500 */
+}

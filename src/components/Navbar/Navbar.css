@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.navbar-sleek {
+  background: #FFFFFF;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #F3F4F6;
+  font-family: 'Inter', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+/* Styling for the Guest Login text */
+.login-nav-link {
+  text-decoration: none;
+  color: #111827; /* Matches the dark 'Products' active color */
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+
+.login-nav-link:hover {
+  color: #6D5AE6; /* DevMarket Brand Purple */
+}
+
+/* Ensures the icon remains a pointer-cursor when wrapped in a Link */
+.profile-icon-wrapper {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.profile-icon {
+  font-size: 1.6rem;
+  color: #111827;
+  --ionicon-stroke-width: 32px; /* Maintains the 'Sleek' thin lines */
+}
+
+.nav-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 4%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* --- LOGO STYLE --- */
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-square {
+  background: #6D5AE6;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  position: relative;
+}
+
+.logo-square ion-icon {
+    font-size: 1.2rem;
+}
+
+.brand-logo span {
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: #6D5AE6; /* Matches the image text color */
+  letter-spacing: -0.5px;
+}
+
+/* --- MENU LINKS --- */
+.nav-menu {
+  display: flex;
+  gap: 32px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #9CA3AF; /* neutral-400 */
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-menu a.active {
+  color: #111827; /* neutral-900 */
+  font-weight: 700;
+}
+
+/* --- SEARCH BAR --- */
+/* Container for the entire right-hand section */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px; /* Space between Search and Icons */
+}
+
+/* Updated Search Bar to match image proportions */
+.search-bar-modern {
+  background: #F9FAFB;
+  border: 1px solid #F3F4F6;
+  border-radius: 12px; /* Smoother rounding */
+  padding: 6px 14px;
+  display: flex;
+  align-items: center;
+  width: 260px; /* Precise width from image_5361e1.png */
+  transition: all 0.2s ease;
+}
+
+.search-bar-modern ion-icon {
+  color: #9CA3AF;
+  font-size: 1.1rem;
+  --ionicon-stroke-width: 32px;
+}
+
+.search-bar-modern input {
+  background: transparent;
+  border: none;
+  outline: none;
+  margin-left: 10px;
+  font-size: 0.9rem;
+  color: #111827;
+  width: 100%;
+}
+
+/* Icons Section */
+.nav-user-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Tight spacing between Cart and Profile */
+}
+
+.nav-user-actions ion-icon {
+  font-size: 1.6rem; /* Slightly larger as seen in image_5361e1.png */
+  color: #111827;
+  cursor: pointer;
+  --ionicon-stroke-width: 32px;
+}
+
+/* Cart Badge specifically positioned for the outline icon */
+.cart-wrapper {
+  position: relative;
+  display: flex;
+  padding: 4px;
+}
+
+.cart-badge {
+  position: absolute;
+  top: 0px;
+  right: -2px;
+  background-color: #6D5AE6;
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 2px 5px;
+  border-radius: 10px;
+  border: 2px solid #FFFFFF;
+}
+
+/* Profile Icon specifically */
+.profile-icon-wrapper {
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+.profile-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: #F3F4F6;
+  border-radius: 50%;
+  color: #6D5AE6;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.profile-icon-wrapper:hover {
+  background: #6D5AE6;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.profile-icon {
+  font-size: 1.4rem;
+}
+
+/* Ensure the login link looks sleek */
+.login-nav-link {
+  color: #111827;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.login-nav-link:hover {
+  background: #F3F4F6;
+}

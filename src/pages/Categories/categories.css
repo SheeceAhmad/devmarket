@@ -1,0 +1,124 @@
+.categories-page-wrapper {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 48px 4%;
+  animation: fadeInUp 0.75s ease-out;
+  background: #f8fafc;
+  border-radius: 28px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.categories-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.categories-header .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #7c3aed;
+  font-weight: 700;
+  font-size: 0.75rem;
+  margin: 0 0 8px;
+}
+
+.categories-header h1 {
+  font-size: clamp(2rem, 2.5vw, 3rem);
+  margin: 0;
+  color: #111827;
+}
+
+.categories-header p {
+  color: #475569;
+  max-width: 640px;
+  margin: 12px 0 0;
+}
+
+.browse-all-btn {
+  background: #6366f1;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+  border: 1px solid transparent;
+}
+
+.browse-all-btn:hover {
+  background: #4f46e5;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.category-card {
+  padding: 32px;
+  background: linear-gradient(180deg, #ffffff 0%, #f7f9ff 100%);
+  border: 1px solid rgba(99, 102, 241, 0.12);
+  border-radius: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 190px;
+  box-shadow: 0 24px 45px rgba(99, 102, 241, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 56px rgba(15, 23, 42, 0.10);
+}
+
+.category-info h2 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+  color: #111827;
+}
+
+.category-info span {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.category-action {
+  margin-top: 20px;
+  align-self: flex-start;
+  padding: 12px 18px;
+  background: #eef2ff;
+  color: #3730a3;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.category-action:hover {
+  background: #c7d2fe;
+}
+
+.categories-loading,
+.categories-error {
+  padding: 28px 24px;
+  border-radius: 16px;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 1rem;
+}
